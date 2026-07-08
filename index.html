@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>What's For Dinner</title>
+    <link rel="icon" href="./images/favicon.png"/>
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+    <header class="bg-white shadow-sm border-bottom">
+        <div class="container py-3">
+
+            <div class="d-flex justify-content-between align-items-center">
+
+                <!-- Logo -->
+                <div class="d-flex align-items-center">
+
+                    <div class="rounded-circle d-flex justify-content-center align-items-center me-3 logo-circle">
+                        <i class="fa-solid fa-utensils text-white fs-4"></i>
+                    </div>
+
+                    <div>
+                        <h1 class="fw-bold mb-0 fs-4">
+                            What's For Dinner
+                        </h1>
+
+                        <small class="text-secondary">
+                            Your daily meal inspiration
+                        </small>
+                    </div>
+
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="d-none d-md-flex align-items-center">
+
+                    <button class="btn border-0 text-secondary">
+                        <i class="fa-solid fa-bookmark fs-5"></i>
+                    </button>
+
+                    <button class="btn border-0 text-secondary">
+                        <i class="fa-solid fa-clock-rotate-left fs-5"></i>
+                    </button>
+
+                    <button class="btn border-0 text-secondary">
+                        <i class="fa-solid fa-gear fs-5"></i>
+                    </button>
+
+                    <img src="./images/avatar-4.jpg"
+                        class="rounded-circle profile-img" alt="avatar-4">
+                </div>
+
+                <!-- Mobile Button -->
+                <button class="navbar-toggler border-0 d-md-none" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#mobileMenu">
+
+                    <i class="fa-solid fa-bars fs-3 text-secondary"></i>
+
+                </button>
+
+            </div>
+
+            <!-- Mobile Menu -->
+
+            <div class="collapse d-md-none mt-4 border-top pt-3" id="mobileMenu">
+
+                <button class="btn w-100 text-start mb-3">
+                    <i class="fa-solid fa-bookmark me-2"></i>
+                    Saved Recipes
+                </button>
+
+                <button class="btn w-100 text-start mb-3">
+                    <i class="fa-solid fa-clock-rotate-left me-2"></i>
+                    Recent
+                </button>
+
+                <button class="btn w-100 text-start mb-3">
+                    <i class="fa-solid fa-gear me-2"></i>
+                    Settings
+                </button>
+
+                <button class="btn w-100 text-start d-flex align-items-center">
+
+                    <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-4.jpg"
+                        class="rounded-circle me-3" width="35" height="35" alt="">
+
+                    Profile
+
+                </button>
+
+            </div>
+
+        </div>
+    </header>
+    <main>
+        <section id="home" class="sec-bg">
+            <div class="container max-w">
+                <div class="row div-height">
+                    <div class="col-lg-5 col-12 position-relative h-100 overflow-hidden p-0 ">
+                        <img id="recipeImage" class="w-100 h-100 object-fit-cover rounded-start-4"
+                            src="./images/photo-1568901346375-23c9450c58cd.jpg" alt="..." />
+                        <div class="position-absolute bg-white top-0 start-0 p-2 rounded-pill my-4 mx-3">
+                            <i class="fa-solid fa-star" style="color: rgb(253, 199, 0);"></i>
+                            <span id="rate" class="text-black fw-medium"></span>
+                            <span id="Reviews" class="text-secondary small"></span>
+                        </div>
+                        <div
+                            class="position-absolute bg-white d-flex justify-content-around rounded-4 py-2 bottom-0 start-0 end-0 m-4">
+                            <div class="text-center">
+                                <i class="fa-solid fa-clock" style="color: rgb(255, 105, 0);"></i>
+                                <p class="text-secondary m-0">Prep Time</p>
+                                <p id="Prep-Time" class="text-black fw-bold">15 min</p>
+                            </div>
+                            <div class="text-center">
+                                <i class="fa-solid fa-fire-burner" style="color: rgb(251, 68, 77);"></i>
+                                <p class="text-secondary m-0">Cook Time</p>
+                                <p id="Cook-Time" class="text-black fw-bold">20 min</p>
+                            </div>
+                            <div class="text-center">
+                                <i class="fa-solid fa-users" style="color: rgb(43, 127, 255);"></i>
+                                <p class="text-secondary m-0">Servings</p>
+                                <p id="Servings" class="text-black fw-bold">4 people</p>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="overflow-auto h-100 bg-white col-lg-7 col-12 p-0">
+                        <div class="h-100 p-4">
+                            <div class="d-flex justify-content-between align-items-center ">
+                                <div>
+                                    <span
+                                        class="py-1 px-3 me-2 rounded-pill bg-success-subtle text-success fs-12 fw-600">Easy</span>
+                                    <span
+                                        class="py-1 px-3 rounded-pill bg-primary-subtle text-primary fs-12 fw-600">American</span>
+                                    <h2 id="recipeName" class="fw-bold text-black fs-36 mt-2">Classic Beef Burger</h2>
+                                    <p id="recipeDescription" class="text-light-emphasis fs-18">Juicy homemade burger
+                                        with all the fixings</p>
+                                </div>
+                                <div class="d-flex gap-2">
+                                    <span
+                                        class="bg-light-orange cursor d-flex justify-content-center align-items-center rounded-4 span-size title-span">
+                                        <i class="fa-solid fa-bookmark" style="color: rgb(234, 88, 12);"></i>
+                                    </span>
+                                    <span
+                                        class="bg-light-orange cursor d-flex justify-content-center align-items-center rounded-4 span-size title-span">
+                                        <i class="fa-solid fa-share-nodes" style="color: rgb(234, 88, 12);"></i>
+                                    </span>
+                                </div>
+                            </div>
+                            <div id="timeWarning"></div>
+                            <div>
+                                <ul class="nav justify-content-center border-bottom my-5 " id="techTabs" role="tablist">
+
+                                    <li class="nav-item" role="presentation">
+                                        <button
+                                            class="nav-link active tech-tab fw-600 border-0 bg-transparent mb-3 me-3 "
+                                            data-bs-toggle="tab" data-bs-target="#Ingredients" type="button">
+                                            <i class="fa-solid fa-list-check me-2"
+                                                style="color: rgb(106, 114, 130);"></i>
+                                            Ingredients
+                                        </button>
+                                    </li>
+
+                                    <li class="nav-item" role="presentation">
+                                        <button class="nav-link tech-tab fw-600 border-0 bg-transparent me-3"
+                                            data-bs-toggle="tab" data-bs-target="#Instructions" type="button">
+                                            <i class="fa-solid fa-book-open me-2"
+                                                style="color: rgb(106, 114, 130);"></i>
+                                            Instructions
+                                        </button>
+                                    </li>
+
+                                    <li class="nav-item" role="presentation">
+                                        <button class="nav-link tech-tab fw-600 border-0 bg-transparent me-3"
+                                            data-bs-toggle="tab" data-bs-target="#Nutrition" type="button">
+                                            <i class="fa-solid fa-chart-pie me-2"
+                                                style="color: rgb(106, 114, 130);"></i>
+                                            Nutrition
+                                        </button>
+                                    </li>
+
+                                    <li class="nav-item" role="presentation">
+                                        <button class="nav-link tech-tab fw-600 border-0 bg-transparent"
+                                            data-bs-toggle="tab" data-bs-target="#chef-tips" type="button">
+                                            <i class="fa-solid fa-lightbulb me-2"
+                                                style="color: rgb(106, 114, 130);"></i>
+                                            Chef's Tips
+                                        </button>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="tab-content mt-5 border-1 border-bottom pb-5">
+                                <div class="tab-pane fade show active" id="Ingredients">
+                                    <div class="w-100 bg-yellow p-4 overflow-auto max-height rounded-4 ">
+                                        <div id="ingredientsList">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="tab-pane fade" id="Instructions">
+                                    <div class="overflow-auto max-height py-3">
+                                        <div id="instructionsList"></div>
+                                    </div>
+                                </div>
+                                <div class="tab-pane fade" id="Nutrition">
+                                    <div class="row overflow-auto max-height">
+                                        <div class="col-12 col-md-6">
+                                            <div
+                                                class="d-flex justify-content-between bg-body-tertiary p-3 rounded-4 mb-3">
+                                                <div class="d-flex align-items-center gap-3">
+                                                    <span
+                                                        class="w-40 d-flex justify-content-center align-items-center rounded-3 card1-span">
+                                                        <i class="fa-solid fa-fire" style="color: rgb(245, 73, 0);"></i>
+                                                    </span>
+                                                    <span class="fw-medium">
+                                                        Calories
+                                                    </span>
+                                                </div>
+                                                <span id="calories" class="fw-bold fs-5"></span>
+                                            </div>
+                                            <div
+                                                class="d-flex justify-content-between bg-body-tertiary p-3 rounded-4 mb-3 ">
+                                                <div class="d-flex align-items-center gap-3">
+                                                    <span
+                                                        class="w-40 d-flex justify-content-center align-items-center card2-span rounded-3">
+                                                        <i class="fa-solid fa-wheat-awn"
+                                                            style="color: rgb(208, 135, 0);"></i>
+                                                    </span>
+                                                    <span class="fw-medium">
+                                                        Carbohydrates
+                                                    </span>
+                                                </div>
+                                                <span id="carbs" class="fw-bold fs-5"></span>
+                                            </div>
+                                            <div
+                                                class="d-flex justify-content-between bg-body-tertiary p-3 rounded-4 mb-3">
+                                                <div class="d-flex align-items-center gap-3">
+                                                    <span
+                                                        class="w-40 d-flex justify-content-center align-items-center rounded-3 card3-span">
+                                                        <i class="fa-solid fa-seedling"
+                                                            style="color: rgb(0, 166, 62);"></i>
+                                                    </span>
+                                                    <span class="fw-medium">
+                                                        Fiber
+                                                    </span>
+                                                </div>
+                                                <span id="fiber" class="fw-bold fs-5"></span>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-md-6">
+                                            <div
+                                                class="d-flex justify-content-between bg-body-tertiary p-3 rounded-4 mb-3">
+                                                <div class="d-flex align-items-center gap-3">
+                                                    <span
+                                                        class="w-40 d-flex justify-content-center align-items-center rounded-3 card4-span">
+                                                        <i class="fa-solid fa-dumbbell"
+                                                            style="color: rgb(21, 93, 252);"></i>
+                                                    </span>
+                                                    <span class="fw-medium">
+                                                        Protein
+                                                    </span>
+                                                </div>
+                                                <span id="protein" class="fw-bold fs-5"></span>
+                                            </div>
+                                            <div
+                                                class="d-flex justify-content-between bg-body-tertiary p-3 rounded-4 mb-3">
+                                                <div class="d-flex align-items-center gap-3">
+                                                    <span
+                                                        class="w-40 d-flex justify-content-center align-items-center rounded-3 card5-span">
+                                                        <i class="fa-solid fa-droplet"
+                                                            style="color: rgb(231, 0, 11);"></i>
+                                                    </span>
+                                                    <span class="fw-medium">
+                                                        Fat
+                                                    </span>
+                                                </div>
+                                                <span id="fat" class="fw-bold fs-5"></span>
+                                            </div>
+                                            <div
+                                                class="d-flex justify-content-between bg-body-tertiary p-3 rounded-4 mb-3">
+                                                <div class="d-flex align-items-center gap-3">
+                                                    <span
+                                                        class="w-40 d-flex justify-content-center align-items-center rounded-3 card6-span">
+                                                        <i class="fa-solid fa-cube"
+                                                            style="color: rgb(230, 0, 118);"></i>
+                                                    </span>
+                                                    <span class="fw-medium">
+                                                        Sodium
+                                                    </span>
+                                                </div>
+                                                <span id="sodium" class="fw-bold fs-5"></span>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="tab-pane fade" id="chef-tips">
+                                    <div class="overflow-auto max-height">
+                                        <div id="chefTipsList"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button id="changeRecipeBtn" class="button-bg rounded-3 px-4 py-3 my-4 border-0">
+                                <i class="fa-solid fa-rotate text-white"></i>
+                                <span class="text-white fw-600">Try Another Recipe</span>
+
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="./js/script.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
