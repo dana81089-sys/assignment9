@@ -2,7 +2,7 @@ var recipes = [
     {
         name: "Classic Beef Burger",
         description: "Juicy homemade burger with all the fixings",
-        image: "/images/Burger.jpg",
+        image: "./images/Burger.jpg",
         timeWarning: null,
         reciperate:
         {
@@ -53,7 +53,7 @@ var recipes = [
     {
         name: "Creamy Spaghetti Carbonara",
         description: "A classic Italian pasta dish with eggs, cheese, and pancetta",
-        image: "/images/spaghettie.jpg",
+        image: "./images/spaghettie.jpg",
         timeWarning: null,
         reciperate:
         {
@@ -104,7 +104,7 @@ var recipes = [
     {
         name: "Caprese Sandwich",
         description: "Fresh Italian sandwich with mozzarella, tomato, and basil",
-        image: "/images/sandwich.jpg",
+        image: "./images/sandwich.jpg",
         reciperate:
         {
             rate: "4.5",
@@ -155,7 +155,7 @@ var recipes = [
     {
         name: "Caesar Salad",
         description: "Classic salad with crispy romaine and creamy dressing",
-        image: "/images/salad.jpg",
+        image: "./images/salad.jpg",
         timeWarning: null,
         reciperate:
         {
@@ -207,7 +207,7 @@ var recipes = [
     {
         name: "Thai Green Curry",
         description: "Vibrant and aromatic curry with vegetables and coconut milk",
-        image: "/images/curry.jpg",
+        image: "./images/curry.jpg",
         timeWarning: null,
         reciperate:
         {
@@ -260,7 +260,7 @@ var recipes = [
     {
         name: "Beef Tacos",
         description: "Flavorful Mexican tacos with seasoned ground beef",
-        image: "/images/tacos.jpg",
+        image: "./images/tacos.jpg",
         timeWarning: null,
         reciperate:
         {
@@ -313,7 +313,7 @@ var recipes = [
     {
         name: "Greek Moussaka",
         description: "Traditional layered eggplant casserole with lamb",
-        image: "/images/Moussaka.jpg",
+        image: "./images/Moussaka.jpg",
         timeWarning: {
             title: "Extended Preparation Time",
             text: "This recipe requires more than 45 minutes to prepare. Plan accordingly!"
@@ -369,7 +369,7 @@ var recipes = [
     {
         name: "Chicken Tikka Masala",
         description: "Rich and creamy Indian curry with tender chicken pieces",
-        image: "/images/Moussaka.jpg",
+        image: "./images/Moussaka.jpg",
         timeWarning: {
             title: "Extended Preparation Time",
             text: "This recipe requires more than 45 minutes to prepare. Plan accordingly!"
@@ -424,7 +424,7 @@ var recipes = [
     {
         name: "BBQ Pulled Pork",
         description: "Slow-cooked tender pork in smoky barbecue sauce",
-        image: "/images/Pulled Pork.jpg",
+        image: "./images/Pulled Pork.jpg",
         timeWarning: {
             title: "Extended Preparation Time",
             text: "This recipe requires more than 45 minutes to prepare. Plan accordingly!"
@@ -478,7 +478,7 @@ var recipes = [
     {
         name: "Pad Thai",
         description: "Popular Thai stir-fried noodles with shrimp and peanuts",
-        image: "/images/Pad Thai.jpg",
+        image: "./images/Pad Thai.jpg",
         timeWarning:null,
         reciperate:
         {
@@ -529,7 +529,7 @@ var recipes = [
     {
         name: "Honey Garlic Salmon",
         description: "Pan-seared salmon with a sweet and savory glaze",
-        image: "/images/salamon.jpg",
+        image: "./images/salamon.jpg",
         timeWarning:null,
         reciperate:
         {
@@ -579,7 +579,7 @@ var recipes = [
     {
         name: "Teriyaki Chicken Bowl",
         description: "Sweet and savory chicken over rice with vegetables",
-        image: "/images/Chicken Bowl.jpg",
+        image: "./images/Chicken Bowl.jpg",
         timeWarning:null,
         reciperate:
         {
